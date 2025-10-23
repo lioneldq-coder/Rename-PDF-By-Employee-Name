@@ -10,20 +10,10 @@ from PyPDF2 import PdfWriter, PdfReader
 
 # List of employees (exact spelling as you want in filenames)
 employee_names = [
-    "Alessandro Giuntini",
-    "Hendri Mosterd Van Niekerk",
-    "Estelle Barrosão Lopes",
-    "Viegas Lopes",
-    "Filipe Rocha Guerra da Silva",
-    "Jair Nunes Neves",
-    "Fernando Miguel Marques Félix de Azevedo",
-    "Sophie Audrey Noirjean Soares Mendes",
-    "Mathieu Pierre Kevin Maurin",
-    "Cyril Raphaël Louis Lener",
-    "Kelly Kempa",
-    "Nuno Filipe Santos Rodrigues",
-    "Antoinette Philippe N. Dachsbeck",
-    "Pedro Miguel Martins Caldeira"
+    "Employee 1",
+    "Employee 2",
+    "Employee 3",
+    "etc.."
 ]
 
 # Folder containing the split PDFs
